@@ -1,11 +1,16 @@
 ## 👋 Hi, I'm Taiga!
 
-**Aspiring Web Developer | Learning Ruby & Rails**
+**Aspiring Web Developer | Learning Ruby on Rails as a first step toward becoming a Web Application Engineer**
 
 ---
 
 ### 🧭 Career
 Hosei University → Construction & Interior Work → Social Media Management → CODEBASE 31st Cohort
+
+---
+
+### 🚀 Projects (In Progress)
+- ow2マッチングアプリ (Overwatch 2 Match App)
 
 ---
 
